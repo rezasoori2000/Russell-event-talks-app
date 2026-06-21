@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+ENV/
+env/
+.env
+
+# Testing & logs
+.pytest_cache/
+*.log
+pip-log.txt
+
+# Editor & IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+
+# Custom development test scripts
+test_fetch.py
+test_parse_html.py
+test_app_parser.py
